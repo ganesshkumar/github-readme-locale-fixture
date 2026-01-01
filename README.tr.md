@@ -1,4 +1,4 @@
-# 日本語の README
+# Türkçe README
 
 [Notes](#notes) · [Relative document](docs/notes.md)
 
@@ -6,4 +6,4 @@
 
 ## Notes
 
-Fixture README A
+Fixture README B
